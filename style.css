@@ -1,0 +1,86 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+html,body {
+    margin:0;
+    padding:0;
+}
+
+html {
+    background: pink;
+}
+
+img {
+    max-width: 100%;
+    width: auto;
+    height: auto;
+}
+
+body {
+    color: rgba(0,0,0,0.875);
+    font: 18px/1.5 "Outfit", sans-serif;
+    font-optical-sizing: auto;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+header {
+    border-bottom: 1px solid rgba(0,0,0,0.5);
+    padding: 2rem;
+    display:flex;
+    justify-content: space-between;
+    background: rgba(0,0,0,0.75);
+    color: white;
+}
+
+header h1 {
+    margin:0;
+    font-size: 1em;
+
+}
+
+nav a {
+    text-decoration:none;
+    padding: 0.5rem;
+}
+
+nav a:link,
+nav a:visited {
+    color: white;
+}
+
+nav a:hover,
+nav a:focus {
+    text-decoration:none;
+    background: rgba(0,0,0,0.5);
+}
+
+main {
+    padding: 2rem;
+}
+
+main > h1:first-of-type {
+    margin-top:0;
+}
+
+/* Figures */
+figure.left {
+    float: left;
+    width: 30%;
+    margin: 0 2rem 2rem 0;
+    background: white;
+    padding: 1rem;
+    box-shadow: 1rem 1rem rgba(0,0,0,0.125);
+}
+
+figure.right {
+    float: right;
+    width: 30%;
+    margin: 0 0 2rem 1rem;
+    background: white;
+    padding: 1rem;
+    box-shadow: 1rem 1rem rgba(0,0,0,0.125);
+}
